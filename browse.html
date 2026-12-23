@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBorrow - Browse Items</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🎒 CampusBorrow</div>
+    <a class="backlink" href="dashboard.html">⬅ Dashboard</a>
+  </header>
+
+  <main class="content">
+    <section class="profile">
+      <h2>🔍 Find an item to borrow</h2>
+      <input type="text" id="searchBox" placeholder="Search by item name (e.g. calculator)">
+      <select id="categoryFilter">
+        <option value="">All categories</option>
+        <option>Calculator</option>
+        <option>Lab coat</option>
+        <option>Drafter</option>
+        <option>Study kit</option>
+        <option>Other</option>
+      </select>
+    </section>
+
+    <section>
+      <h2 class="section-title">🛍️ Available items</h2>
+      <div id="browseList" class="item-list"></div>
+    </section>
+  </main>
+
+  <script type="module" src="browse.js"></script>
+</body>
+</html>

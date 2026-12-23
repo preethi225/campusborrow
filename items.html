@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBorrow - My Items</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🎒 CampusBorrow</div>
+    <a class="backlink" href="dashboard.html">⬅ Dashboard</a>
+  </header>
+
+  <main class="content">
+    <section class="profile">
+      <h2>➕ Add an item to lend</h2>
+      <form id="itemForm">
+        <input type="text" id="itemName" placeholder="Item name (e.g. Casio calculator)" required>
+        <select id="itemCategory" required>
+          <option value="">Choose a category</option>
+          <option>Calculator</option>
+          <option>Lab coat</option>
+          <option>Drafter</option>
+          <option>Study kit</option>
+          <option>Other</option>
+        </select>
+        <select id="itemCondition" required>
+          <option value="">Current condition</option>
+          <option>Good</option>
+          <option>Minor wear</option>
+        </select>
+        <textarea id="itemDesc" placeholder="Short description" required></textarea>
+        <button type="submit">Add item ✨</button>
+      </form>
+      <p id="itemMessage"></p>
+    </section>
+
+    <section>
+      <h2 class="section-title">📦 My Items</h2>
+      <div id="itemList" class="item-list"></div>
+    </section>
+  </main>
+
+  <script type="module" src="items.js"></script>
+</body>
+</html>

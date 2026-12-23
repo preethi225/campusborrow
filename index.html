@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBorrow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+
+    <section class="hero">
+      <div class="logo">🎒 CampusBorrow</div>
+      <h2>Need it for a day?<br>Borrow it from a friend!</h2>
+      <p>Share calculators, lab coats, drafters and more with students on your campus.</p>
+
+      <div class="cards">
+        <div class="card">🧮<span>Calculators</span></div>
+        <div class="card">🥼<span>Lab coats</span></div>
+        <div class="card">📐<span>Drafters</span></div>
+        <div class="card">📚<span>Study kits</span></div>
+      </div>
+
+      <div class="steps">
+        <span>1️⃣ List</span>
+        <span>2️⃣ Request</span>
+        <span>3️⃣ Approve</span>
+        <span>4️⃣ Return</span>
+      </div>
+    </section>
+
+    <section class="form-side">
+      <div class="box">
+        <div class="avatar">🎓</div>
+        <h1>Welcome!</h1>
+        <p class="tagline">Log in or create your student account</p>
+
+        <div class="tabs">
+          <button id="loginTab" class="active">Login</button>
+          <button id="signupTab">Sign Up</button>
+        </div>
+
+        <form id="loginForm">
+          <div class="field"><span>📧</span><input type="email" id="loginEmail" placeholder="Email" required></div>
+          <div class="field"><span>🔒</span><input type="password" id="loginPassword" placeholder="Password" required></div>
+          <button type="submit">Login ➜</button>
+        </form>
+
+        <form id="signupForm" class="hidden">
+          <div class="field"><span>👤</span><input type="text" id="signupName" placeholder="Full name" required></div>
+          <div class="field"><span>🆔</span><input type="text" id="signupRoll" placeholder="Roll number" required></div>
+          <div class="field"><span>📧</span><input type="email" id="signupEmail" placeholder="Email" required></div>
+          <div class="field"><span>🔒</span><input type="password" id="signupPassword" placeholder="Password (min 6 characters)" required></div>
+          <button type="submit">Create account ✨</button>
+        </form>
+
+        <p id="message"></p>
+      </div>
+    </section>
+
+  </div>
+
+  <script type="module" src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusBorrow - Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🎒 CampusBorrow</div>
+    <button id="logoutBtn">Logout 🚪</button>
+  </header>
+
+  <main class="content">
+    <section class="welcome">
+      <h1>Hello, <span id="userName">...</span>! 👋</h1>
+      <p>What would you like to do today?</p>
+    </section>
+
+    <section class="profile">
+      <h2>🎓 My Profile</h2>
+      <p><b>Name:</b> <span id="pName"></span></p>
+      <p><b>Roll number:</b> <span id="pRoll"></span></p>
+      <p><b>Email:</b> <span id="pEmail"></span></p>
+    </section>
+
+    <section class="menu">
+      <a class="tile" href="items.html">📦<span>My Items</span></a>
+      <a class="tile" href="browse.html">🔍<span>Browse Items</span></a>
+      <a class="tile" href="requests.html">🤝<span>Requests</span></a>
+      <a class="tile" href="history.html">🔁<span>Returns and History</span></a>
+    </section>
+  </main>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
